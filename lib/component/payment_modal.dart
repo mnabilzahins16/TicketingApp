@@ -43,8 +43,7 @@ class PaymentModal extends StatelessWidget {
       'title': 'Tunai',
       'subtitle': 'Pembayaran Tunai',
       'image': 'assets/images/money-cash.png',
-      'message':
-          'Jika pembayaran telah diterima, klik button konfirmasi pembayaran untuk menyelesaikan transaksi.',
+      'message': 'Jika pembayaran telah diterima, klik button konfirmasi pembayaran untuk menyelesaikan transaksi.',
       'type': 'cash',
     },
     {
@@ -58,8 +57,7 @@ class PaymentModal extends StatelessWidget {
       'title': 'QRIS',
       'subtitle': 'Scan QR untuk Membayar',
       'image': 'assets/images/qr-code.png',
-      'message':
-          'Gunakan aplikasi e-wallet atau mobile banking untuk scan QR di atas dan selesaikan pembayaran',
+      'message': 'Gunakan aplikasi e-wallet atau mobile banking untuk scan QR di atas dan selesaikan pembayaran',
       'type': 'qris',
     },
   ];
